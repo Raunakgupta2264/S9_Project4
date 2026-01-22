@@ -29,11 +29,11 @@ function Contact() {
 
                     <div className="info-section">
                          <p>I'm belongs to ---{location.state?.course}</p>
-                        <p><span>ID Number:</span> 2500080092</p>
+                        <p><span>ID Number:</span> 2500031322</p>
                         <p><span>Name:</span> Omen</p>
-                        <p><span>Phone:</span> 7889XXXXX</p>
+                        <p><span>Phone:</span> 7739XXXXX</p>
                         <p><span>Email:</span> Omen999@gmail.com</p>
-                        <p><span>Department:</span> AI & DS</p>
+                        <p><span>Department:</span>CSE</p>
                         <p><span>College:</span>KL UNIVERSITY</p>
                     </div>
                     {/* Message Box */}
